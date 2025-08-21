@@ -1,0 +1,14 @@
+multi-pod-multi-container-K8/
+├── app/                # Node.js source code
+│   ├── index.js
+│   ├── package.json
+│   └── package-lock.json
+├── docker/             # Dockerfile(s), docker-compose.yml
+├── k8s/                # Kubernetes YAMLs
+│   ├── mongo-config.yml
+│   ├── persistant-storage.yml
+│   ├── mongo-pvc-deployment.yml
+│   ├── mongodb-service.yml
+│   ├── nodejs-deployment.yml
+│   └── nodejs-service.yml
+└── reset.sh

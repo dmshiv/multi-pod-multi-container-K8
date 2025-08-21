@@ -1,0 +1,9 @@
+node_modules
+logs.txt
+*.log
+.git
+.gitignore
+reset.sh
+persistant-storage.yml
+docker-compose.yml
+K8-compose.yml

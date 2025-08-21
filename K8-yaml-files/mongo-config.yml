@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mongo-config
+data:
+    MONGO_HOST: mongodb-service
+    MONGO_PORT: "27017"
+    MONGO_DB: emailapp
+
+
+##What the ConfigMap does:
+
+#Lets you customize MongoDB’s behavior (e.g., storage paths, network settings).
+#You can mount this ConfigMap as a file or set environment variables in the MongoDB pod.

@@ -1,0 +1,31 @@
+## Docker Compose file for MongoDB and Node.js application commented out use later 
+
+# services:
+#   mongo:
+#     image: mongo:6
+#     container_name: mongo
+#     ports:
+#       - "27018:27017"   # Host 27018 -> Container 27017
+#     volumes:
+#       - mongo_data:/data/db
+#     networks:
+#       - my-net
+#
+#   app:
+#     build: .
+#     platform: linux/amd64
+#     container_name: myapp
+#     ports:
+#       - "3000:3000"      # App accessible on localhost:3000
+#     environment:
+#       - MONGO_URL=mongodb://mongo:27017/emailapp
+#     depends_on:
+#       - mongo
+#     networks:
+#       - my-net
+#
+# volumes:
+#   mongo_data:
+#
+# networks:
+#  my-net:
